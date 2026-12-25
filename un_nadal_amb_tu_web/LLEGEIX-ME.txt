@@ -1,5 +1,0 @@
-UN NADAL AMB TU
-
-Obre index.html amb Chrome, Edge, Safari o Firefox. La web funciona localment i les fotografies es carreguen des de la carpeta fotos.
-
-Per compartir-la amb un enllaç públic, cal publicar aquesta carpeta en un servei d'allotjament web estàtic (per exemple GitHub Pages o Netlify).
